@@ -85,8 +85,114 @@ full_report(){
 	echo "========================================"
 }
 
-full_report
 
+while true
+do
+	echo "1. Successfull Logins"
+	echo
+	
+	echo "2. Failed Logins"
+	echo
 
+	echo "3. Sudo usage"
+	echo
 
+	echo "4. Error Messages"
+	echo
 
+	echo "5. Critical Messages"
+	echo
+
+	echo "6. Alert Messages"
+	echo
+
+	echo "7. Emergency Messages"
+	echo
+
+	echo "8. Warning Messages"
+	echo
+
+	echo "9. Top 5 IP Address"
+	echo
+
+	echo "10. Full report"
+	echo
+
+	echo "11. Save report"
+	echo
+
+	echo "0. Exit"
+	echo 
+
+	read -p "Select an option:" choice
+
+	case $choice in
+		1)
+			echo
+			echo "Successfull logins: $(login_success)"
+			exit 0
+			;;
+		
+		2)
+			echo
+			echo "Failed logins: $(login_failed)"
+			;;
+		
+		3)
+			echo
+			echo "Sudo usage: $(sudo_count)"
+			;;
+		
+		4)
+			echo
+			echo "Error Messages: $(error_count)"
+			;;
+		5)
+			echo
+			echo "Critical Messages: $(crit_count)"
+			;;
+		
+		6)
+			echo
+			echo "Alert Messages: $(alert_count)"
+			;;
+		
+		7)
+			echo
+			echo "Emergency Messages: $(emerg_count)"
+			;;
+		
+		8) 
+			echo
+			echo "Warning Messages: $(warning_count)"
+			;;
+		
+		9)
+			echo
+			top_ips
+			;;
+		
+		10)
+			echo
+			full_report
+			;;
+
+		11)
+			echo
+			full_report > report.txt
+			echo
+			echo "Report saved to report.txt"
+			;;
+
+		12)
+			echo "Goodbye"
+			exit 0
+			;;
+		
+		*)
+			echo "Invalid option!!"
+			;;
+		
+	esac
+
+done
