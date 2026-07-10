@@ -184,7 +184,7 @@ do
 			echo "Report saved to report.txt"
 			;;
 
-		12)
+		0)
 			echo "Goodbye"
 			exit 0
 			;;
