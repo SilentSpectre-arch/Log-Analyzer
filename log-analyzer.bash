@@ -136,45 +136,54 @@ do
 		2)
 			echo
 			echo "Failed logins: $(login_failed)"
+			exit 0
 			;;
 		
 		3)
 			echo
 			echo "Sudo usage: $(sudo_count)"
+			exit 0
 			;;
 		
 		4)
 			echo
 			echo "Error Messages: $(error_count)"
+			exit 0
 			;;
 		5)
 			echo
 			echo "Critical Messages: $(crit_count)"
+			exit 0
 			;;
 		
 		6)
 			echo
 			echo "Alert Messages: $(alert_count)"
+			exit 0
 			;;
 		
 		7)
 			echo
 			echo "Emergency Messages: $(emerg_count)"
+			exit 0
 			;;
 		
 		8) 
 			echo
 			echo "Warning Messages: $(warning_count)"
+			exit 0
 			;;
 		
 		9)
 			echo
 			top_ips
+			exit 0
 			;;
 		
 		10)
 			echo
 			full_report
+			exit 0
 			;;
 
 		11)
@@ -182,6 +191,7 @@ do
 			full_report > report.txt
 			echo
 			echo "Report saved to report.txt"
+			exit 0
 			;;
 
 		0)
@@ -191,6 +201,7 @@ do
 		
 		*)
 			echo "Invalid option!!"
+			echo "Try again!!"
 			;;
 		
 	esac
